@@ -15,7 +15,7 @@
         "bun-types": "^1.4.4",
         "npm-run-all2": "^9.0.4",
         "prettier": "^3.9.10",
-        "typescript": "^6.0.3",
+        "typescript": "~6.0.3",
       },
     },
   },
