@@ -5,6 +5,12 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    ignore:
+      # typescript-eslint's peer range is <6.1.0, and TypeScript 7 (native
+      # port) drops the JS compiler API it relies on. Hold TypeScript on
+      # 6.0.x until typescript-eslint widens its peer range.
+      - dependency-name: 'typescript'
+        versions: ['>=6.1.0']
     groups:
       bun:
         patterns:
